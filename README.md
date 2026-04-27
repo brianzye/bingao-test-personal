@@ -1,2 +1,2 @@
-# bingao-test-personal
+# Bingao Test Personal
 this is a test repo
